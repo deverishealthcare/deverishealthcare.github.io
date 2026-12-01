@@ -44,8 +44,8 @@ export const products: readonly Product[] = [
       "Formulated as softgel vaginal capsules for optimal patient comfort and local compliance",
       "Comprehensive broad-spectrum coverage for mixed aerobic-anaerobic vaginal infections",
     ],
-    image: "/images/products/qvamycin.jpg",
-    alt: "Qvamycin Clindamycin, Clotrimazole and Tinidazole softgel vaginal capsules packaging",
+    image: "/images/products/medicine-container.jpg",
+    alt: "Illustrative medicine container and tablet, not Qvamycin packaging",
     accentColor: "#be185d", // vibrant magenta pink matching package
     therapeuticCategory: "Gynaecology & Women's Health",
   },
@@ -67,8 +67,8 @@ export const products: readonly Product[] = [
       "Poly-antibiotic resistant strain allowing co-administration during antibiotic regimens",
       "Ready-to-drink convenient 5 ml mini-bottles, tasteless and odourless for high compliance",
     ],
-    image: "/images/products/enzoflora.jpg",
-    alt: "Enzoflora Bacillus Clausii Spores oral suspension mini bottles and carton",
+    image: "/images/manufacturing.jpg",
+    alt: "Illustrative laboratory research image, not Enzoflora packaging",
     accentColor: "#1d4ed8", // clean medical blue matching carton
     therapeuticCategory: "Gastroenterology & Probiotics",
   },
@@ -90,8 +90,8 @@ export const products: readonly Product[] = [
       "Palatable orange flavour ensuring high patient acceptance",
       "Gentle osmotic action promoting natural bowel motility without dependency",
     ],
-    image: "/images/products/flowlact.jpg",
-    alt: "Flowlact Lactulose Solution suspension bottle orange flavoured sugar-free syrup",
+    image: "/images/products/medicine-container.jpg",
+    alt: "Illustrative medicine container and tablet, not Flowlact packaging",
     accentColor: "#c2410c", // warm orange-terracotta matching packaging
     therapeuticCategory: "Gastroenterology & Digestive Health",
   },
@@ -123,7 +123,7 @@ export const marketingServices: readonly Service[] = [
     ],
     topic: "PCD franchise opportunity",
     image: "/images/distribution.jpg",
-    alt: "Pharmaceutical distribution packaging and marketing materials",
+    alt: "Illustrative warehouse supply operations",
   },
   {
     id: "distribution",
@@ -138,7 +138,7 @@ export const marketingServices: readonly Service[] = [
     ],
     topic: "Stockist / Distribution",
     image: "/images/manufacturing.jpg",
-    alt: "Pharmaceutical product supply and wholesale distribution",
+    alt: "Illustrative laboratory research at a partner facility",
   },
   {
     id: "ethical-marketing",
@@ -153,7 +153,7 @@ export const marketingServices: readonly Service[] = [
     ],
     topic: "Product inquiry",
     image: "/images/about-lab.jpg",
-    alt: "Healthcare and medical professional collaboration",
+    alt: "Illustrative pharmaceutical research",
   },
 ];
 

@@ -23,6 +23,7 @@ import { BusinessContacts, CompanyProfile } from "@/components/company-details";
 import { InquiryForm, InquiryLink } from "@/components/inquiry-form";
 import { MarketingServicesGrid, ProductShowcase } from "@/components/offerings";
 import { SiteHeader } from "@/components/site-header";
+import { assetUrl } from "@/lib/assets";
 import { company } from "@/lib/company";
 import { products, questions } from "@/lib/site-content";
 
@@ -84,7 +85,9 @@ export default function HomePage() {
       <main id="main-content" tabIndex={-1}>
         {/* Hero Section */}
         <section className="hero" id="home" aria-labelledby="hero-title" data-nav-section>
-          <div className="hero-image" aria-hidden="true" />
+          <div className="hero-image" aria-hidden="true">
+            <img src={assetUrl("/images/hero-research.jpg")} alt="" fetchPriority="high" />
+          </div>
           <div className="hero-orbit" aria-hidden="true" />
           <div className="shell hero-inner">
             <div className="hero-firm-tag">
@@ -176,7 +179,9 @@ export default function HomePage() {
         <section className="section about-section" id="about" aria-labelledby="about-title" data-nav-section>
           <div className="shell about-grid">
             <div className="about-visual">
-              <div className="about-photo" aria-hidden="true" />
+              <div className="about-photo" aria-hidden="true">
+                <img src={assetUrl("/images/about-lab.jpg")} alt="" loading="lazy" />
+              </div>
               <div className="about-note">
                 <span className="icon-tile">
                   <HeartPulse size={22} strokeWidth={1.7} aria-hidden="true" />
@@ -336,6 +341,7 @@ export default function HomePage() {
             <InquiryLink topic="Stockist / Distribution">Distributor / Stockist</InquiryLink>
             <a href="#company-profile">Company Profile</a>
             <a href="#faq">FAQs</a>
+            <a href="/b/">View Version B website</a>
           </nav>
           <div className="footer-links footer-contact">
             <h2>Commercial Office</h2>

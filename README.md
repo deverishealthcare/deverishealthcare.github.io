@@ -9,6 +9,6 @@ npm ci
 npm run dev
 ```
 
-Run `npm run build` to type-check and create the production build. The GitHub Pages build is published at `/deverishealthcare/a/`.
+Run `npm run build` to type-check and create the production build. The GitHub Pages build is published at the site root.
 
 The inquiry form opens a prefilled email draft; the static site does not store or send inquiries itself.

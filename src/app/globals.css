@@ -261,6 +261,10 @@ h4 {
   background: radial-gradient(ellipse at 75% 42%, #d7c3f1 0%, #ebe3f8 42%, var(--hero-base) 78%);
 }
 .hero-image img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
   object-fit: cover;
   object-position: 55% 44%;
 }
@@ -505,12 +509,11 @@ h4 {
   background: radial-gradient(ellipse at 74% 35%, #ffffffc7, transparent 34%), linear-gradient(135deg, #c9b5e9, #eee8f7 58%, #bda5e1);
   overflow: hidden;
 }
-.product-card-art {
+.product-card-image {
   position: absolute;
   inset: 0;
-  background: radial-gradient(ellipse at 78% 70%, #ffffffaa, transparent 24%);
-}
-.product-card-image {
+  width: 100%;
+  height: 100%;
   object-fit: cover;
   transition: transform 0.35s ease;
 }
@@ -535,6 +538,12 @@ h4 {
   display: flex;
   flex: 1;
   flex-direction: column;
+}
+.product-disclaimer {
+  margin-top: 16px;
+  color: #6b6175;
+  font-size: 12.5px;
+  line-height: 1.55;
 }
 .product-category {
   font-size: 11px;
@@ -758,18 +767,11 @@ h4 {
   aspect-ratio: 1.78;
   background: #e9e3f4;
 }
-.capability-card-art {
+.capability-image img {
   position: absolute;
   inset: 0;
-  background: radial-gradient(ellipse at 74% 35%, #ffffffc7, transparent 34%), linear-gradient(135deg, #c9b5e9, #eee8f7 58%, #bda5e1);
-}
-.capability-card:nth-child(2) .capability-card-art {
-  background: radial-gradient(ellipse at 30% 28%, #ffffffc7, transparent 35%), linear-gradient(135deg, #b9d8e9, #eaf3f7 58%, #9fc2d7);
-}
-.capability-card:nth-child(3) .capability-card-art {
-  background: radial-gradient(ellipse at 72% 30%, #ffffffc7, transparent 35%), linear-gradient(135deg, #d7c6a9, #f3efe6 58%, #cbb58d);
-}
-.capability-image img {
+  width: 100%;
+  height: 100%;
   object-fit: cover;
   transition: transform 0.35s ease;
 }
@@ -915,6 +917,10 @@ h4 {
   background: radial-gradient(ellipse at 30% 32%, #ffffffc7, transparent 36%), linear-gradient(135deg, #c9b5e9, #eee8f7 58%, #bda5e1);
 }
 .about-photo img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
   object-fit: cover;
   object-position: 55% center;
 }

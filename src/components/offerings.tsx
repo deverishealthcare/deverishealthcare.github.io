@@ -21,6 +21,7 @@ import {
   type Product,
   type Service,
 } from "@/lib/site-content";
+import { assetUrl } from "@/lib/assets";
 
 export function ProductShowcase() {
   const [selectedProduct, setSelectedProduct] = useState<Product | null>(null);
@@ -38,7 +39,7 @@ export function ProductShowcase() {
         {products.map((item) => (
           <article className="product-card" key={item.id}>
             <div className="product-card-media">
-              <div className="product-card-art" aria-hidden="true" />
+              <img className="product-card-image" src={assetUrl(item.image)} alt={item.alt} loading="lazy" />
               <span
                 className="product-badge"
                 style={{ backgroundColor: `${item.accentColor}18`, color: item.accentColor, borderColor: `${item.accentColor}40` }}
@@ -94,6 +95,7 @@ export function ProductShowcase() {
           </article>
         ))}
       </div>
+      <p className="product-disclaimer">Product images are illustrative and do not show Deveris packaging.</p>
 
       {/* Product Details Modal */}
       <dialog
@@ -211,7 +213,7 @@ export function MarketingServicesGrid() {
         {marketingServices.map((item, index) => (
           <article className="capability-card" key={item.id}>
             <div className="capability-image">
-              <div className="capability-card-art" aria-hidden="true" />
+              <img src={assetUrl(item.image)} alt={item.alt} loading="lazy" />
               <span className="capability-index" aria-hidden="true">
                 0{index + 1}
               </span>
