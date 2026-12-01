@@ -3,6 +3,7 @@
 import { ArrowRight, ArrowUpRight, Check, X } from "lucide-react";
 import { useEffect, useRef, useState } from "react";
 import { InquiryLink } from "@/components/inquiry-form";
+import { assetUrl } from "@/lib/assets";
 import { capabilities, productFilters, products, type Capability, type Product } from "@/lib/site-content";
 
 export function CapabilityGrid() {
@@ -19,7 +20,7 @@ export function CapabilityGrid() {
         {capabilities.map((item, index) => (
           <article className="capability-card" key={item.id}>
             <div className="capability-image">
-              <div className="capability-card-art" aria-hidden="true" />
+              <img src={assetUrl(item.image)} alt={item.alt} loading="lazy" />
               <span className="capability-index" aria-hidden="true">0{index + 1}</span>
             </div>
             <div className="capability-content">

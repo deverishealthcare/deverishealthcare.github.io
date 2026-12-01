@@ -4,7 +4,7 @@ import { fileURLToPath, URL } from "node:url";
 import { defineConfig } from "vite";
 
 export default defineConfig({
-  base: process.env.NODE_ENV === "production" ? "/deverishealthcare/b/" : "/",
+  base: process.env.NODE_ENV === "production" ? "/b/" : "/",
   plugins: [react(), tailwindcss()],
   resolve: {
     alias: {

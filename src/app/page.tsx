@@ -8,6 +8,7 @@ import { BusinessContacts, CompanyProfile } from "@/components/company-details";
 import { InquiryForm, InquiryLink } from "@/components/inquiry-form";
 import { CapabilityGrid, ProductGrid } from "@/components/offerings";
 import { SiteHeader } from "@/components/site-header";
+import { assetUrl } from "@/lib/assets";
 import { company } from "@/lib/company";
 import { questions } from "@/lib/site-content";
 
@@ -34,7 +35,9 @@ export default function HomePage() {
       <SiteHeader />
       <main id="main-content" tabIndex={-1}>
         <section className="hero" id="home" aria-labelledby="hero-title" data-nav-section>
-          <div className="hero-image" aria-hidden="true" />
+          <div className="hero-image" aria-hidden="true">
+            <img src={assetUrl("/images/hero-research.jpg")} alt="" fetchPriority="high" />
+          </div>
           <div className="hero-orbit" aria-hidden="true" />
           <div className="shell hero-inner">
             <Eyebrow className="hero-kicker">Pharmaceutical marketing</Eyebrow>
@@ -80,7 +83,9 @@ export default function HomePage() {
         <section className="section about-section" id="about" aria-labelledby="about-title" data-nav-section>
           <div className="shell about-grid">
             <div className="about-visual">
-              <div className="about-photo" aria-hidden="true" />
+              <div className="about-photo" aria-hidden="true">
+                <img src={assetUrl("/images/about-lab.jpg")} alt="" loading="lazy" />
+              </div>
               <div className="about-note">
                 <span className="icon-tile"><MapPin size={22} strokeWidth={1.7} aria-hidden="true" /></span>
                 <span><strong>Registered in {company.office.city}</strong><small>{company.office.state}, {company.office.country}</small></span>
