@@ -54,18 +54,13 @@ jobs:
         working-directory: sites/a
         run: |
           npm ci
-          npm run build -- --outDir ../../dist/a
+          npm run build -- --outDir ../../dist --emptyOutDir
 
       - name: Install and build Version B
         working-directory: sites/b
         run: |
           npm ci
-          npm run build -- --outDir ../../dist/b
-
-      - name: Add Pages landing page
-        run: |
-          mkdir -p dist
-          cp .github/pages-index.html dist/index.html
+          npm run build -- --outDir ../../dist/b --emptyOutDir
 
       - name: Upload Pages artifact
         uses: actions/upload-pages-artifact@v3
