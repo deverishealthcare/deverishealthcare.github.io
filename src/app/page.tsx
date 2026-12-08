@@ -6,7 +6,6 @@ import {
   Award,
   Building2,
   CheckCircle2,
-  Handshake,
   HeartPulse,
   Layers,
   MapPin,
@@ -38,11 +37,6 @@ const commitments = [
     detail: "Gynaecology & Gastroenterology specialties",
     icon: Pill,
   },
-  {
-    title: "PCD & Distribution Rights",
-    detail: "Monopoly-based territory partnerships",
-    icon: Handshake,
-  },
 ];
 
 const marketingPillars = [
@@ -55,7 +49,7 @@ const marketingPillars = [
   {
     title: "Specialized Field Inputs & Detailing",
     detail:
-      "We equip medical representatives and franchise distributors with high-quality visual aids, scientific product literature, and ethical promotion materials.",
+      "We equip medical representatives with high-quality visual aids, scientific product literature, and ethical promotion materials.",
     icon: Layers,
   },
   {
@@ -107,7 +101,7 @@ export default function HomePage() {
                 View our products <ArrowRight size={18} strokeWidth={2} aria-hidden="true" />
               </a>
               <a className="button button-outline" href="#contact">
-                Franchise inquiry <ArrowUpRight size={17} strokeWidth={2} aria-hidden="true" />
+                Contact us <ArrowUpRight size={17} strokeWidth={2} aria-hidden="true" />
               </a>
             </div>
 
@@ -135,7 +129,7 @@ export default function HomePage() {
               </span>
               <span>
                 <strong>Dewas, Madhya Pradesh</strong>
-                <small>Pharmaceutical Marketing &amp; PCD Franchise</small>
+                <small>Pharmaceutical Marketing</small>
               </span>
             </div>
           </div>
@@ -188,7 +182,7 @@ export default function HomePage() {
                 </span>
                 <span>
                   <strong>Pure Marketing Focus</strong>
-                  <small>Ethical Brand Building &amp; PCD Growth</small>
+                  <small>Ethical Brand Building</small>
                 </span>
               </div>
             </div>
@@ -217,17 +211,16 @@ export default function HomePage() {
           <CompanyProfile />
         </section>
 
-        {/* Marketing Capabilities & Franchise Opportunities */}
+        {/* Marketing Capabilities */}
         <section className="section capabilities-section" id="services" aria-labelledby="services-title" data-nav-section>
           <div className="shell">
             <div className="section-head section-head-split">
               <div>
                 <Eyebrow>Partner With Us</Eyebrow>
-                <h2 id="services-title">PCD franchise &amp; distribution.</h2>
+                <h2 id="services-title">Our marketing capabilities.</h2>
               </div>
               <p>
-                We offer monopoly distribution rights, promotional inputs, and reliable supply to pharma professionals
-                and stockists across India.
+                We provide promotional inputs and ethical marketing support to healthcare professionals.
               </p>
             </div>
             <MarketingServicesGrid />
@@ -248,7 +241,7 @@ export default function HomePage() {
                 As a marketing firm, our reputation rests on therapeutic outcomes. We only partner with WHO-GMP and cGMP
                 certified manufacturing units ensuring verified batch consistency, assay accuracy, and strict stability testing.
               </p>
-              <InquiryLink className="button button-light" topic="PCD franchise opportunity" context="Quality documentation request">
+              <InquiryLink className="button button-light" topic="Product inquiry" context="Quality documentation request">
                 Inquire about quality docs <ArrowUpRight size={17} strokeWidth={2} aria-hidden="true" />
               </InquiryLink>
             </div>
@@ -303,11 +296,10 @@ export default function HomePage() {
             <div className="contact-copy">
               <Eyebrow>Business Inquiries</Eyebrow>
               <h2 id="contact-title">
-                Let&apos;s build a <span className="purple-text">strong partnership.</span>
+                Contact our team
               </h2>
               <p>
-                Interested in district PCD rights for Qvamycin, Enzoflora, or Flowlact? Looking to stock our products?
-                Reach our commercial team directly.
+                For product or business inquiries, reach our commercial team directly.
               </p>
 
               <BusinessContacts />
@@ -335,10 +327,8 @@ export default function HomePage() {
             <a href="#products">Flowlact Syrup</a>
             <a href="#about">About Firm</a>
           </nav>
-          <nav className="footer-links" aria-label={`Connect with ${company.name}`}>
-            <h2>Partnership</h2>
-            <InquiryLink topic="PCD franchise opportunity">PCD Franchise</InquiryLink>
-            <InquiryLink topic="Stockist / Distribution">Distributor / Stockist</InquiryLink>
+          <nav className="footer-links" aria-label={`Company information for ${company.name}`}>
+            <h2>Company</h2>
             <a href="#company-profile">Company Profile</a>
             <a href="#faq">FAQs</a>
             <a href="/b/">View Version B website</a>

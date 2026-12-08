@@ -103,7 +103,7 @@ export function InquiryForm() {
     >
       <div className="form-heading">
         <h3 id="form-title">Send a Business Inquiry</h3>
-        <p>Franchise, stockist, or product inquiries can be prepared as an email.</p>
+        <p>Product and business inquiries can be prepared as an email.</p>
       </div>
 
       <fieldset className="form-fields">
@@ -214,7 +214,7 @@ export function InquiryForm() {
             <textarea
               id="inquiry-message"
               name="message"
-              placeholder="Share your requirements (e.g., target district for PCD franchise, expected volume, or questions about Qvamycin, Enzoflora, or Flowlact)..."
+              placeholder="Share your requirements or questions about Qvamycin, Enzoflora, or Flowlact..."
               minLength={10}
               maxLength={2000}
               rows={4}

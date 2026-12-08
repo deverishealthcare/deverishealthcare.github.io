@@ -1,6 +1,4 @@
 export const inquiryTopics = [
-  "PCD franchise opportunity",
-  "Stockist / Distribution",
   "Product inquiry",
   "Institutional / Hospital supply",
   "Business partnerships",

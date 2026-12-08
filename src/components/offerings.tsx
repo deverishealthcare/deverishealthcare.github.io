@@ -64,15 +64,6 @@ export function ProductShowcase() {
                 </div>
               </div>
 
-              <div className="product-indications">
-                <span className="indications-heading">Key Indications:</span>
-                <ul className="indication-tags">
-                  {item.indications.map((ind) => (
-                    <li key={ind}>{ind}</li>
-                  ))}
-                </ul>
-              </div>
-
               <div className="product-card-actions">
                 <button
                   type="button"
@@ -180,14 +171,6 @@ export function ProductShowcase() {
                 onClick={() => dialogRef.current?.close()}
               >
                 Inquire about {selectedProduct.name} <ArrowRight size={17} aria-hidden="true" />
-              </InquiryLink>
-              <InquiryLink
-                className="button button-outline"
-                topic="PCD franchise opportunity"
-                context={`PCD Franchise for ${selectedProduct.name}`}
-                onClick={() => dialogRef.current?.close()}
-              >
-                Franchise Rights <ArrowUpRight size={16} aria-hidden="true" />
               </InquiryLink>
             </div>
           </div>

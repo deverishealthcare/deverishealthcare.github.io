@@ -111,36 +111,6 @@ export type Service = {
 
 export const marketingServices: readonly Service[] = [
   {
-    id: "pcd-franchise",
-    title: "PCD Pharma Franchise",
-    category: "Franchise Partnerships",
-    description: "Monopoly-based PCD franchise opportunities across districts with promotional inputs, visual aids, and steady supply support.",
-    detail: "We partner with dedicated medical representatives, distributors, and franchise entrepreneurs looking to establish strong regional pharmaceutical presence with quality formulations.",
-    highlights: [
-      "District-wise monopoly distribution rights",
-      "Comprehensive promotional tools (LBLs, visual aids, reminder cards, catch covers)",
-      "Competitive net rates and attractive margins",
-    ],
-    topic: "PCD franchise opportunity",
-    image: "/images/distribution.jpg",
-    alt: "Illustrative warehouse supply operations",
-  },
-  {
-    id: "distribution",
-    title: "Stockist & Wholesale Distribution",
-    category: "Supply Chain",
-    description: "Fast-moving pharmaceutical distribution partnerships across Madhya Pradesh and pan-India retail chemist networks.",
-    detail: "We supply our branded formulations through reliable supply chains, ensuring consistent stock availability, verified batch releases, and prompt order dispatch.",
-    highlights: [
-      "Timely dispatch and batch-wise quality documentation",
-      "Transparent billing, pricing, and credit terms",
-      "Direct communication with company leadership",
-    ],
-    topic: "Stockist / Distribution",
-    image: "/images/manufacturing.jpg",
-    alt: "Illustrative laboratory research at a partner facility",
-  },
-  {
     id: "ethical-marketing",
     title: "Ethical & Doctor Promotion",
     category: "Medical Marketing",
@@ -160,15 +130,11 @@ export const marketingServices: readonly Service[] = [
 export const questions = [
   {
     question: "Is Deveris Health Care a manufacturing company or a marketing company?",
-    answer: "Deveris Health Care (OPC) Private Limited is a specialized pharmaceutical marketing firm. We focus on ethical promotion, PCD franchise partnerships, distribution, and commercializing high-quality branded formulations manufactured by certified WHO-GMP partner facilities.",
+    answer: "Deveris Health Care (OPC) Private Limited is a specialized pharmaceutical marketing firm. We focus on ethical promotion and commercializing high-quality branded formulations manufactured by certified WHO-GMP partner facilities.",
   },
   {
     question: "What are your initial products and therapeutic segments?",
     answer: "Our initial product range includes Qvamycin (Clindamycin, Clotrimazole & Tinidazole Softgel Vaginal Capsules) for gynaecology and women's health; Enzoflora (Bacillus Clausii 2 Billion Spores Suspension 5 ml) for gut microbiota and diarrhoea; and Flowlact (Lactulose Solution 200 ml Sugar-Free Orange Flavour) for gentle constipation relief.",
-  },
-  {
-    question: "How can I apply for a PCD franchise or distributorship?",
-    answer: "You can submit the inquiry form on this page, email deverishealthcare@gmail.com, or call +91 75665 89549. Please specify your target territory, district, and previous pharmaceutical marketing or distribution experience.",
   },
   {
     question: "Where does my online inquiry go?",
